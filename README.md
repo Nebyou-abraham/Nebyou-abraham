@@ -1,58 +1,35 @@
-Nebyou Abraham
+# Nebyou Abraham
 
-IT professional and founder based in the Boston area. I hold a CompTIA CySA+, Splunk Core User, and Google Cybersecurity certification, and I'm finishing my B.S. in Information Technology at UMass Boston with a cybersecurity focus.
+IT support and help desk candidate based in Boston, open to relocating to the DC/VA/MD area. I'm finishing a B.S. in Information Technology (System Administration track) at UMass Boston, expected December 2027.
 
-I work on-site at a Google campus handling physical security and infrastructure access. Outside of that, I'm building Taskwell, a productivity app for people who actually struggle to focus — not people who just want a prettier to-do list.
+## Certifications
 
+CompTIA CySA+ | Splunk Core Certified User | Google Cybersecurity Professional Certificate | Cisco Network Defense | CompTIA Network+ (exam scheduled Jan 20, 2027)
 
-What I'm building
+## What I work with
 
-Taskwell is a cross-platform mobile app (React Native, iOS and Android) built under my company NATech Solutions LLC. It's currently in beta on TestFlight. Most productivity apps assume you already have focus and just need organization. Taskwell starts from the other direction.
+Cloud (AWS): EC2, VPC, IAM, S3, CloudWatch, AWS CLI, from 50+ hands-on labs at UMass Boston
 
+Security: Splunk, SIEM, log analysis, Kali Linux, Nmap
 
-Technical focus
+Data: Tableau, SAS, SQL/MySQL
 
+Development: Python, Swift, React Native, Firebase, HTML, CSS, Linux/Bash, Cloudflare
 
-Cybersecurity: Threat detection, network analysis, vulnerability scanning, SIEM, Splunk, Wireshark, Kali Linux
-Networking: TCP/IP, DHCP, Active Directory, Cisco Packet Tracer, OPNSense Firewall
-Development: React Native, Expo, Firebase, Python, SQL, HTML/CSS, Swift
-Tools: VMware Workstation, Nmap, ServiceNow, Jira, Cloudflare, Microsoft 365
+## Experience
 
+Security Officer, GardaWorld (Google campus, Cambridge MA). I verify identities and resolve lost or faulty badge requests under the client's access policy, and escalate to Global Security when something doesn't add up. It is the same verify-and-escalate workflow a help desk uses for a password reset.
 
+Founder, NATech Solutions LLC. I build software products.
 
-Certifications
+## Education and training
 
+UMass Boston, B.S. Information Technology (expected December 2027)
 
-CompTIA CySA+
-Splunk Core User
-Google Cybersecurity Professional
-Microsoft 365 Certified: Fundamentals
+Per Scholas cybersecurity program (Jul to Oct 2025), class speaker. Lab work included a network vulnerability scanner built with Nmap and Kali Linux in VMware Workstation.
 
+## Contact
 
-
-Background
-
-Graduated from Per Scholas' 15-week cybersecurity program in March 2026. Before that, 3+ years in customer-facing roles that taught me more about troubleshooting under pressure than most coursework did. I build things, break things in lab environments to understand them, and write it all down.
-
-
-Connect
-
-
-Portfolio: nebyou-abraham.com
 LinkedIn: linkedin.com/in/nebyou-abraham
-Email: nebyouabraham11@gmail.com
 
-<!--
-**Nebyou-abraham/Nebyou-Abraham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Email: nebyouabraham03@gmail.com
